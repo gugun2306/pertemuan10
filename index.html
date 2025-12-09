@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Input Nilai UTS Siswa</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+        background-color: #f4f4f4;
+        text-align: center;
+      }
+      .container {
+        background-color: #fff;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        width: 300px;
+        margin: 50px auto;
+      }
+      h2 {
+        color: #333;
+      }
+      label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: bold;
+        text-align: left;
+      }
+      .number,
+      .submit {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 20px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        box-sizing: border-box;
+      }
+      .submit {
+        background-color: #5cb85c;
+        color: white;
+        border: none;
+        cursor: pointer;
+        font-size: 16px;
+      }
+      .submit:hover {
+        background-color: #4cae4c;
+      }
+
+      
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2>Input Jumlah Siswa</h2>
+      <form action="form_input.php" method="POST">
+        <label for="jumlah_siswa">Jumlah Siswa:</label>
+        <input
+          type="number"
+          class="number"
+          id="jumlah_siswa"
+          name="jumlah_siswa"
+          min="1"
+          **max="45"
+          **
+          required
+        />
+        <input type="submit" class="submit" value="Lanjut" />
+      </form>
+    </div>
+  </body>
+</html>
